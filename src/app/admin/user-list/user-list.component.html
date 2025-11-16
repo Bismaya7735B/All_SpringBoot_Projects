@@ -1,0 +1,16 @@
+<h3>Users</h3>
+<table class="table table-striped">
+  <thead>
+    <tr><th>ID</th><th>Username</th><th>Email</th><th>Action</th></tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let u of users">
+      <td>{{u.id}}</td>
+      <td>{{u.username}}</td>
+      <td>{{u.email}}</td>
+      <td>
+        <button class="btn btn-danger btn-sm" (click)="delete(u.id)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

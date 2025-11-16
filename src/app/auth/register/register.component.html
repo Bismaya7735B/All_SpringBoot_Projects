@@ -1,0 +1,15 @@
+<div class="row justify-content-center">
+  <div class="col-md-4">
+    <div class="card p-3 shadow">
+      <h4>Register</h4>
+      <select class="form-select mb-2" [(ngModel)]="role">
+        <option value="USER">USER</option>
+        <option value="ADMIN">ADMIN</option>
+      </select>
+      <input class="form-control mb-2" placeholder="Username" [(ngModel)]="form.username">
+      <input class="form-control mb-2" placeholder="Email" [(ngModel)]="form.email">
+      <input type="password" class="form-control mb-3" placeholder="Password" [(ngModel)]="form.password">
+      <button class="btn btn-success w-100" (click)="register()">Register</button>
+    </div>
+  </div>
+</div>
